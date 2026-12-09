@@ -1,0 +1,29 @@
+{
+ "source_rows": 5574,
+ "duplicates_removed": 434,
+ "conflicting_templates_dropped": 0,
+ "kept": 5140,
+ "seed": 0,
+ "fractions": [
+  0.7,
+  0.15,
+  0.15
+ ],
+ "splits": {
+  "train": {
+   "rows": 3598,
+   "spam": 436,
+   "sha256": "c31ff3233673b211daa7aa8990d6ccc17a2f4892c41ff6e75166fe20e3c8f2d2"
+  },
+  "val": {
+   "rows": 771,
+   "spam": 93,
+   "sha256": "45e14340499f6901134a5e96f38f78fe2a769c0bd09f8707165a53116cea602b"
+  },
+  "test": {
+   "rows": 771,
+   "spam": 94,
+   "sha256": "22fe8b97c8f4e5d9bc1b9761a346a0b488330569aab08cf93989ac39ad2ece7c"
+  }
+ }
+}
